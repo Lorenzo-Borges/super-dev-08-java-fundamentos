@@ -1,6 +1,6 @@
 public class Exemplo00 {
     public static void main(String[] args) {
-        Exemplo08TratamentoExcecoes executor = new Exemplo08TratamentoExcecoes();
+        Exercicios executor = new Exercicios();
         executor.executar();
     }
 }
